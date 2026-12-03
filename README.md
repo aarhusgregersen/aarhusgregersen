@@ -6,8 +6,6 @@
 
 ## I'm a full stack developer, avid learner and a lover of coffee ☕
 
-- 🔭 I’m currently working @ [Spaak Technologies][workwebsite]!
-- 🌱 I’m currently diving deep on building complex AI analysis engines without killing our server
 - 🥅 2026 Goals: Read 1-2 of the best programming books (as a self taught programmer, I never did)
 - ⚡ Fun fact: I love quiet mornings, learning new things & black coffee ☕
 
@@ -84,48 +82,48 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-871%20hrs%2018%20mins-blue?style=flat)
 
-**🐱 My GitHub Data** 
+**🐱 My GitHub Data**
 
-> 📦 114.7 kB Used in GitHub's Storage 
- > 
+> 📦 114.7 kB Used in GitHub's Storage
+ >
 > 🏆 4,266 Contributions in the Year 2026
- > 
+ >
 > 🚫 Not Opted to Hire
- > 
-> 📜 49 Public Repositories 
- > 
-> 🔑 29 Private Repositories 
- > 
-📊 **This Week I Spent My Time On** 
+ >
+> 📜 49 Public Repositories
+ >
+> 🔑 29 Private Repositories
+ >
+📊 **This Week I Spent My Time On**
 
 ```text
 🕑︎ Time Zone: Europe/Copenhagen
 
-💬 Programming Languages: 
-TypeScript               5 hrs 25 mins       ██████████░░░░░░░░░░░░░░░   38.51 % 
-Other                    3 hrs 24 mins       ██████░░░░░░░░░░░░░░░░░░░   24.22 % 
-Markdown                 3 hrs 22 mins       ██████░░░░░░░░░░░░░░░░░░░   23.98 % 
-Bash                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
-JSON                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
+💬 Programming Languages:
+TypeScript               5 hrs 25 mins       ██████████░░░░░░░░░░░░░░░   38.51 %
+Other                    3 hrs 24 mins       ██████░░░░░░░░░░░░░░░░░░░   24.22 %
+Markdown                 3 hrs 22 mins       ██████░░░░░░░░░░░░░░░░░░░   23.98 %
+Bash                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 %
+JSON                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 %
 
-🔥 Editors: 
-Claude Code              13 hrs 39 mins      ████████████████████████░   96.99 % 
-Notion                   12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
-Codex Vscode             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
-VS Code                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+🔥 Editors:
+Claude Code              13 hrs 39 mins      ████████████████████████░   96.99 %
+Notion                   12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 %
+Codex Vscode             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 %
+VS Code                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 %
 
-🐱‍💻 Projects: 
-cleaning                 9 hrs 3 mins        ████████████████░░░░░░░░░   64.23 % 
-hq                       1 hr 54 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
-mono                     1 hr 19 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.41 % 
-product-research         29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
-mgregersendk             21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
+🐱‍💻 Projects:
+cleaning                 9 hrs 3 mins        ████████████████░░░░░░░░░   64.23 %
+hq                       1 hr 54 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.50 %
+mono                     1 hr 19 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.41 %
+product-research         29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 %
+mgregersendk             21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 %
 
-💻 Operating System: 
-Mac                      14 hrs 5 mins       █████████████████████████   100.00 % 
+💻 Operating System:
+Mac                      14 hrs 5 mins       █████████████████████████   100.00 %
 ```
 
-🤖 **AI Coding This Week** 
+🤖 **AI Coding This Week**
 
 ```text
 ⏱ AI Coding Time: 13 hrs 54 mins (98.74%)
@@ -138,9 +136,9 @@ Mac                      14 hrs 5 mins       ███████████�
 
 🧠 93 AI Sessions, 277 AI Prompts
 
-Opus                     14,127 lines        █████████████████████████   100.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     14,127 lines        █████████████████████████   100.00 %
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.95% of written lines came from AI
@@ -149,14 +147,14 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 🚀 High AI Trust — 0.04% of changed lines were hand-edited
 ```
 
-**I Mostly Code in TypeScript** 
+**I Mostly Code in TypeScript**
 
 ```text
-TypeScript               40 repos            ███████████░░░░░░░░░░░░░░   42.11 % 
-Ruby                     18 repos            █████░░░░░░░░░░░░░░░░░░░░   18.95 % 
-HTML                     9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.47 % 
-Astro                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
-Python                   2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
+TypeScript               40 repos            ███████████░░░░░░░░░░░░░░   42.11 %
+Ruby                     18 repos            █████░░░░░░░░░░░░░░░░░░░░   18.95 %
+HTML                     9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.47 %
+Astro                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 %
+Python                   2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 %
 ```
 
 
@@ -166,5 +164,5 @@ Python                   2 repos             █░░░░░░░░░░�
 <!--END_SECTION:waka-->
 
 [website]: https://mgregersen.dk
-[workwebsite]: https://www.spaak.ai/
+[workwebsite]: https://www.churchdesk.com/
 [linkedin]: https://www.linkedin.com/in/martinaarhus/
