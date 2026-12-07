@@ -78,15 +78,15 @@
 ### ⚡ WakaTime Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C419%20hrs%2033%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C419%20hrs%2041%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-882%20hrs%2056%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-883%20hrs%204%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 116.3 kB Used in GitHub's Storage 
+> 📦 116.4 kB Used in GitHub's Storage 
  > 
-> 🏆 4,329 Contributions in the Year 2026
+> 🏆 4,333 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -100,49 +100,49 @@
 🕑︎ Time Zone: Europe/Copenhagen
 
 💬 Programming Languages: 
-Markdown                 8 hrs 13 mins       ██████████░░░░░░░░░░░░░░░   40.64 % 
-TypeScript               5 hrs 55 mins       ███████░░░░░░░░░░░░░░░░░░   29.25 % 
-Other                    4 hrs               █████░░░░░░░░░░░░░░░░░░░░   19.77 % 
-JSON                     35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
-SQL                      20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
+Markdown                 9 hrs 10 mins       █████████████░░░░░░░░░░░░   50.80 % 
+TypeScript               3 hrs 59 mins       ██████░░░░░░░░░░░░░░░░░░░   22.06 % 
+Other                    3 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   18.43 % 
+JSON                     34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
+Text                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
 
 🔥 Editors: 
-Claude Code              18 hrs 28 mins      ███████████████████████░░   91.26 % 
-VS Code                  1 hr 41 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.39 % 
-Notion                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
+Claude Code              16 hrs 22 mins      ███████████████████████░░   90.59 % 
+VS Code                  1 hr 37 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.02 % 
+Notion                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
 
 🐱‍💻 Projects: 
-cleaning                 9 hrs 43 mins       ████████████░░░░░░░░░░░░░   48.05 % 
-hq                       3 hrs 22 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.69 % 
-om-mig                   2 hrs 32 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.52 % 
-mgregersendk             1 hr 48 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.96 % 
-product-research         35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
+cleaning                 6 hrs 15 mins       █████████░░░░░░░░░░░░░░░░   34.63 % 
+om-mig                   4 hrs 44 mins       ███████░░░░░░░░░░░░░░░░░░   26.19 % 
+hq                       2 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
+mgregersendk             1 hr 48 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
+product-research         35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
 
 💻 Operating System: 
-Mac                      20 hrs 14 mins      █████████████████████████   100.00 % 
+Mac                      18 hrs 4 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 36 mins (91.93%)
+⏱ AI Coding Time: 16 hrs 28 mins (91.13%)
 
-✍️ 15,938 lines written by AI, 117 lines written by hand (99.27% AI-written)
+✍️ 10,752 lines written by AI, 112 lines written by hand (98.97% AI-written)
 
-🔤 18,918,159 Input Tokens, 2,354,519 Output Tokens
+🔤 13,260,722 Input Tokens, 1,596,379 Output Tokens
 
-💵 $233.71 Estimated AI Cost This Week
+💵 $150.25 Estimated AI Cost This Week
 
-🧠 108 AI Sessions, 438 AI Prompts
+🧠 79 AI Sessions, 349 AI Prompts
 
-Opus                     19,417 lines        █████████████████████████   100.00 % 
+Opus                     12,201 lines        █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.27% of written lines came from AI
-📄 Detailed Prompter — average 1,088 characters per prompt
+🤖 AI-Driven — 98.97% of written lines came from AI
+📄 Detailed Prompter — average 1,119 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.67% of changed lines were hand-edited
+🚀 High AI Trust — 1.02% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -158,7 +158,7 @@ Python                   2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 04:05:28 UTC
+ Last Updated on 07/12/2026 04:22:08 UTC
 <!--END_SECTION:waka-->
 
 [website]: https://mgregersen.dk
