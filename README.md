@@ -53,11 +53,11 @@
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [TypeScript &quot;Type &#39;X&#39; Is Not Assignable to Type &#39;Y&#39;&quot;: Patterns and Fixes](https://www.mgregersen.dk/fix-type-not-assignable-to-type-typescript/)
 - [Fix &quot;Cannot Use Import Statement Outside a Module&quot; in TypeScript](https://www.mgregersen.dk/fix-cannot-use-import-statement-outside-module-typescript/)
 - [Fix ERR_MODULE_NOT_FOUND in TypeScript ESM Projects](https://www.mgregersen.dk/fix-err-module-not-found-typescript-esm/)
 - [How to Migrate from the OpenAI SDK to Vercel AI SDK](https://www.mgregersen.dk/blog-migrate-openai-sdk-to-vercel-ai-sdk/)
 - [Angular vs React: An Honest Review After 6 Years With Both](https://www.mgregersen.dk/angular-versus-react-honest-review/)
-- [How to Fix the “Nest Can’t Resolve Dependencies” Error in NestJS](https://www.mgregersen.dk/how-to-fix-the-nest-cant-resolve-dependencies-error-in-nestjs/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
