@@ -78,19 +78,19 @@
 ### ⚡ WakaTime Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C446%20hrs%2015%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C446%20hrs%2055%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-916%20hrs%2039%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-917%20hrs%2020%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 117.9 kB Used in GitHub's Storage 
  > 
-> 🏆 4,408 Contributions in the Year 2026
+> 🏆 4,419 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 50 Public Repositories 
+> 📜 51 Public Repositories 
  > 
 > 🔑 31 Private Repositories 
  > 
@@ -152,17 +152,17 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               40 repos            ███████████░░░░░░░░░░░░░░   42.11 % 
-Ruby                     18 repos            █████░░░░░░░░░░░░░░░░░░░░   18.95 % 
-HTML                     9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.47 % 
-Astro                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
-Python                   2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
+TypeScript               41 repos            ███████████░░░░░░░░░░░░░░   42.71 % 
+Ruby                     18 repos            █████░░░░░░░░░░░░░░░░░░░░   18.75 % 
+HTML                     9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
+Astro                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
+Python                   2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
 ```
 
 
 
 
- Last Updated on 16/12/2026 10:13:52 UTC
+ Last Updated on 17/12/2026 03:21:32 UTC
 <!--END_SECTION:waka-->
 
 [website]: https://mgregersen.dk
