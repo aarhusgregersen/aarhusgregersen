@@ -86,7 +86,7 @@
 
 > 📦 118.0 kB Used in GitHub's Storage 
  > 
-> 🏆 4,446 Contributions in the Year 2026
+> 🏆 4,447 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -100,51 +100,51 @@
 🕑︎ Time Zone: Europe/Copenhagen
 
 💬 Programming Languages: 
-TypeScript               8 hrs 33 mins       ████████░░░░░░░░░░░░░░░░░   33.19 % 
-Other                    7 hrs 43 mins       ████████░░░░░░░░░░░░░░░░░   30.00 % 
-Markdown                 6 hrs 6 mins        ██████░░░░░░░░░░░░░░░░░░░   23.68 % 
-Bash                     35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
-JSON                     28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
+TypeScript               8 hrs 21 mins       █████████░░░░░░░░░░░░░░░░   35.54 % 
+Other                    7 hrs 7 mins        ████████░░░░░░░░░░░░░░░░░   30.28 % 
+Markdown                 4 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   20.43 % 
+JSON                     28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
+HTML                     27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
 
 🔥 Editors: 
-Claude Code              23 hrs 20 mins      ███████████████████████░░   90.62 % 
-VS Code                  1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.07 % 
-Codex Vscode             41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.71 % 
-Notion                   20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
-Codex Exec               4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
+Claude Code              21 hrs 7 mins       ██████████████████████░░░   89.82 % 
+VS Code                  1 hr 16 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
+Codex Vscode             41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.97 % 
+Notion                   20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
+Codex Exec               4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
 
 🐱‍💻 Projects: 
-mono                     8 hrs 49 mins       █████████░░░░░░░░░░░░░░░░   34.28 % 
-cleaning                 4 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.96 % 
-hq                       2 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.73 % 
-dotfiles                 2 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.61 % 
-mgregersendk             1 hr 58 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.64 % 
+mono                     8 hrs 49 mins       █████████░░░░░░░░░░░░░░░░   37.57 % 
+cleaning                 4 hrs 28 mins       █████░░░░░░░░░░░░░░░░░░░░   19.03 % 
+hq                       2 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.03 % 
+dotfiles                 2 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.94 % 
+mgregersendk             1 hr 58 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.37 % 
 
 💻 Operating System: 
-Mac                      25 hrs 46 mins      █████████████████████████   100.00 % 
+Mac                      23 hrs 30 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 24 hrs 10 mins (93.81%)
+⏱ AI Coding Time: 21 hrs 56 mins (93.29%)
 
-✍️ 31,913 lines written by AI, 50 lines written by hand (99.84% AI-written)
+✍️ 30,376 lines written by AI, 49 lines written by hand (99.84% AI-written)
 
-🔤 27,057,040 Input Tokens, 3,829,673 Output Tokens
+🔤 24,522,095 Input Tokens, 3,611,109 Output Tokens
 
-💵 $370.55 Estimated AI Cost This Week
+💵 $348.48 Estimated AI Cost This Week
 
-🧠 176 AI Sessions, 570 AI Prompts
+🧠 164 AI Sessions, 506 AI Prompts
 
-Opus                     35,059 lines        █████████████████████████   99.99 % 
+Opus                     33,493 lines        █████████████████████████   99.99 % 
 GPT                      2 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.84% of written lines came from AI
-📚 Verbose Prompter — average 3,414 characters per prompt
+📚 Verbose Prompter — average 3,682 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.16% of changed lines were hand-edited
 ```
@@ -162,7 +162,7 @@ Python                   2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 19/12/2026 02:23:39 UTC
+ Last Updated on 20/12/2026 02:01:32 UTC
 <!--END_SECTION:waka-->
 
 [website]: https://mgregersen.dk
