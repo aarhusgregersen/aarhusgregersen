@@ -78,15 +78,15 @@
 ### ⚡ WakaTime Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C453%20hrs%2042%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C454%20hrs%2046%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-926%20hrs%2028%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-927%20hrs%2030%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 118.1 kB Used in GitHub's Storage 
  > 
-> 🏆 4,488 Contributions in the Year 2026
+> 🏆 4,541 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -100,68 +100,68 @@
 🕑︎ Time Zone: Europe/Copenhagen
 
 💬 Programming Languages: 
-Other                    3 hrs 28 mins       ████████░░░░░░░░░░░░░░░░░   31.84 % 
-TypeScript               3 hrs 20 mins       ████████░░░░░░░░░░░░░░░░░   30.66 % 
-Markdown                 2 hrs 25 mins       ██████░░░░░░░░░░░░░░░░░░░   22.19 % 
-JSON                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.80 % 
-SQL                      17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.66 % 
+TypeScript               5 hrs 42 mins       █████████░░░░░░░░░░░░░░░░   37.80 % 
+Other                    3 hrs 52 mins       ██████░░░░░░░░░░░░░░░░░░░   25.67 % 
+Markdown                 3 hrs 28 mins       ██████░░░░░░░░░░░░░░░░░░░   22.99 % 
+JSON                     29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
+Bash                     23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
 
 🔥 Editors: 
-Claude Code              9 hrs 27 mins       ██████████████████████░░░   86.71 % 
-VS Code                  47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.29 % 
-Notion                   20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.07 % 
-Codex Vscode             11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
-Codex Exec               7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
+Claude Code              13 hrs 36 mins      ███████████████████████░░   90.21 % 
+VS Code                  44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.89 % 
+Notion                   15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
+Codex Exec               14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
+Notes                    14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
 
 🐱‍💻 Projects: 
-mono                     4 hrs 44 mins       ███████████░░░░░░░░░░░░░░   43.46 % 
-mgregersendk             1 hr 25 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.10 % 
-hq                       1 hr 16 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.70 % 
-cleaning                 1 hr 13 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.18 % 
-fieldtrip                43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 % 
+mono                     6 hrs 57 mins       ████████████░░░░░░░░░░░░░   46.13 % 
+hq                       3 hrs 24 mins       ██████░░░░░░░░░░░░░░░░░░░   22.61 % 
+cleaning                 1 hr 42 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.30 % 
+mgregersendk             1 hr 30 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
+product-research         37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.11 % 
 
 💻 Operating System: 
-Mac                      10 hrs 54 mins      █████████████████████████   100.00 % 
+Mac                      15 hrs 5 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 48 mins (89.96%)
+⏱ AI Coding Time: 13 hrs 53 mins (92.01%)
 
-✍️ 6,878 lines written by AI, 45 lines written by hand (99.35% AI-written)
+✍️ 8,545 lines written by AI, 45 lines written by hand (99.48% AI-written)
 
-🔤 8,414,839 Input Tokens, 1,124,140 Output Tokens
+🔤 10,031,288 Input Tokens, 1,362,175 Output Tokens
 
-💵 $161.61 Estimated AI Cost This Week
+💵 $114.95 Estimated AI Cost This Week
 
-🧠 73 AI Sessions, 224 AI Prompts
+🧠 77 AI Sessions, 294 AI Prompts
 
-Opus                     9,022 lines         █████████████████████████   99.99 % 
-GPT                      1 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Opus                     9,491 lines         █████████████████████████   100.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.35% of written lines came from AI
-📚 Verbose Prompter — average 2,451 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.64% of changed lines were hand-edited
+🤖 AI-Driven — 99.48% of written lines came from AI
+📚 Verbose Prompter — average 2,638 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 0.53% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               42 repos            ███████████░░░░░░░░░░░░░░   43.30 % 
-Ruby                     18 repos            █████░░░░░░░░░░░░░░░░░░░░   18.56 % 
-HTML                     9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.28 % 
-Astro                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
-Python                   2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
+TypeScript               42 repos            ███████████░░░░░░░░░░░░░░   42.86 % 
+Ruby                     18 repos            █████░░░░░░░░░░░░░░░░░░░░   18.37 % 
+HTML                     9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.18 % 
+Astro                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
+Python                   2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
 ```
 
 
 
 
- Last Updated on 23/12/2026 03:27:07 UTC
+ Last Updated on 24/12/2026 03:31:08 UTC
 <!--END_SECTION:waka-->
 
 [website]: https://mgregersen.dk
